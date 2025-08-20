@@ -1,0 +1,25 @@
+Info Created .vscode/extensions.json with dbt extension recommendation
+Success Project created successfully!
+Info Project name: data_pipeline
+Info Project directory: data_pipeline
+Info Setting up your profile...
+Success Profile written to /Users/klaiz/.dbt/profiles.yml
+Validating profile inputs, adapters, and connection
+
+dbt-fusion 2.0.0-beta.46
+   Loading ~/.dbt/profiles.yml
+ Debugging profile: dev
+ Debugging dbt version: 2.0.0-beta.46
+ Debugging platform: macos x86_64 (unix)
+ Debugging adapter type: snowflake (remote)
+ Debugging dependencies:
+  git: OK
+ Debugging connection:
+  "warehouse": "dbt_wh",
+  "account": "RNPUALN-AG73679",
+  "user": "laizk",
+  "schema": "dbt_schema",
+  "role": "dbt_role",
+  "database": "dbt_db"
+ Debugging connection test: OK
+  Debugged All checks passed!
